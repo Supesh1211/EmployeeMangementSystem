@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  
+  <servlet>
+  <servlet-name>tom</servlet-name>
+  <servlet-class>star.gold</servlet-class>
+  </servlet>
+  
+  
+  <servlet-mapping>
+  <servlet-name>tom</servlet-name>
+  <url-pattern>/savedata</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+  <servlet-name>Jerry</servlet-name>
+  <servlet-class>star.LoginServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  <servlet-name>Jerry</servlet-name>
+  <url-pattern>/checkdata</url-pattern>
+  </servlet-mapping>
+</web-app>
